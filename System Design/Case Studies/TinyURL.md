@@ -1,1 +1,0 @@
-![TinyURL](images/Bitly.png)
